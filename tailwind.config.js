@@ -1,0 +1,1 @@
+module.exports={content:["./index.html","./js/*.js"],theme:{extend:{colors:{paper:"#f2f2f2",card:"#ffffff",ink:"#111111",muted:"#666666",mint:"#222222",deep:"#111111",line:"#e9e9e9"},fontFamily:{display:["'Gentium Book Plus'","Georgia","serif"],sans:["Poppins","system-ui","sans-serif"]}}}}
